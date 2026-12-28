@@ -4,6 +4,8 @@ const addBtn = document.getElementById("addBtn");
 
 const taskList = document.getElementById("taskList");
 
+const priorityInput = document.getElementById("priority");
+
 function addTask(shouldSave = true) {
     const taskText = taskInput.value.trim();
 
