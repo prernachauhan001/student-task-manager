@@ -15,6 +15,7 @@ function addTask(shouldSave = true) {
     }
 
     const task = document.createElement("li");
+    task.dataset.priority = priorityInput.value;
 
     task.textContent = taskText;
     const editBtn = document.createElement("button");
