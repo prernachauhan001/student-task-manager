@@ -90,3 +90,20 @@ function loadTasks() {
     saveTasks();
 }
 loadTasks();
+let currentFilter = "all";
+
+function filterTasks(filter) {
+    currentFilter = filter;
+
+    taskList.querySelectorAll("li").forEach(function(task) {
+        const completed = task.classList.contains("completed");
+
+        if (filter === "all") {
+            task.style.display = "flex";
+        } else if (filter === "completed") {
+            task.style.display = completed ? "flex" : "none";
+        } else {
+            task.style.display = completed ? "none" : "flex";
+        }
+    });
+}
