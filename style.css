@@ -56,3 +56,11 @@ p {
 #taskList {
     list-style: none;
 }
+#taskList li {
+    background-color: #f1f5f9;
+    padding: 12px;
+    margin-bottom: 10px;
+    border-radius: 8px;
+    color: #334155;
+    cursor: pointer;
+}
