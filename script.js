@@ -23,6 +23,10 @@ deleteBtn.className = "delete-btn";
     task.addEventListener("click", function() {
     task.classList.toggle("completed");
 });
+deleteBtn.addEventListener("click", function(event) {
+    event.stopPropagation();
+    task.remove();
+});
     task.appendChild(deleteBtn);
     taskList.appendChild(task);
 
