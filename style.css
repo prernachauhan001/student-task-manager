@@ -77,3 +77,11 @@ p {
     justify-content: space-between;
     align-items: center;
 }
+.delete-btn {
+    background-color: #ef4444;
+    color: white;
+    border: none;
+    padding: 7px 12px;
+    border-radius: 5px;
+    cursor: pointer;
+}
