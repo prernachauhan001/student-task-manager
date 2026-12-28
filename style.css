@@ -85,3 +85,6 @@ p {
     border-radius: 5px;
     cursor: pointer;
 }
+.delete-btn:hover {
+    background-color: #dc2626;
+}
