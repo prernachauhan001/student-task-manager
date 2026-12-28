@@ -106,3 +106,11 @@ p {
     gap: 8px;
     margin-bottom: 20px;
 }
+.filters button {
+    background-color: #e2e8f0;
+    color: #334155;
+    border: none;
+    padding: 8px 15px;
+    border-radius: 6px;
+    cursor: pointer;
+}
