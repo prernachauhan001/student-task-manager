@@ -50,3 +50,6 @@ p {
     border-radius: 8px;
     cursor: pointer;
 }
+#addBtn:hover {
+    background-color: #1d4ed8;
+}
