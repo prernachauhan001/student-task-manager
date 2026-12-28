@@ -27,6 +27,15 @@ priorityLabel.textContent = priorityInput.value;
 priorityLabel.className = "priority-label";
 
 task.appendChild(priorityLabel);
+if (dueDateInput.value) {
+    const dateLabel = document.createElement("small");
+
+    dateLabel.textContent = dueDateInput.value;
+
+    dateLabel.className = "date-label";
+
+    task.appendChild(dateLabel);
+}
     const editBtn = document.createElement("button");
 
 editBtn.textContent = "Edit";
