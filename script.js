@@ -53,3 +53,18 @@ function saveTasks() {
 
     localStorage.setItem("tasks", JSON.stringify(tasks));
 }
+function loadTasks() {
+    const tasks = JSON.parse(
+        localStorage.getItem("tasks") || "[]"
+    );
+
+    tasks.forEach(function(savedTask) {
+        taskInput.value = savedTask.text;
+
+        addTask();
+
+        if (savedTask.completed) {
+            taskList.lastElementChild.classList.add("completed");
+        }
+    });
+}
