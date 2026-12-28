@@ -38,3 +38,15 @@ taskInput.addEventListener("keydown", function(event) {
         addTask();
     }
 });
+function saveTasks() {
+    const tasks = [];
+
+    taskList.querySelectorAll("li").forEach(function(task) {
+        tasks.push({
+            text: task.firstChild.textContent,
+            completed: task.classList.contains("completed")
+        });
+    });
+
+    localStorage.setItem("tasks", JSON.stringify(tasks));
+}
