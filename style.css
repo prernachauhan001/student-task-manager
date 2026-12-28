@@ -53,3 +53,6 @@ p {
 #addBtn:hover {
     background-color: #1d4ed8;
 }
+#taskList {
+    list-style: none;
+}
