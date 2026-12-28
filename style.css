@@ -139,3 +139,33 @@ p {
     color: #64748b;
     margin-left: 8px;
 }
+body.dark {
+    background-color: #0f172a;
+}
+
+body.dark .container {
+    background-color: #1e293b;
+}
+
+body.dark h1 {
+    color: #93c5fd;
+}
+
+body.dark p {
+    color: #cbd5e1;
+}
+
+body.dark #taskList li {
+    background-color: #334155;
+    color: white;
+}
+
+#themeBtn {
+    background-color: #334155;
+    color: white;
+    border: none;
+    padding: 8px 12px;
+    border-radius: 6px;
+    cursor: pointer;
+    margin-bottom: 15px;
+}
