@@ -24,3 +24,8 @@ h1 {
     color: #1e3a8a;
     margin-bottom: 10px;
 }
+p {
+    text-align: center;
+    color: #64748b;
+    margin-bottom: 25px;
+}
