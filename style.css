@@ -101,3 +101,8 @@ p {
 .edit-btn:hover {
     background-color: #15803d;
 }
+.filters {
+    display: flex;
+    gap: 8px;
+    margin-bottom: 20px;
+}
