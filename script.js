@@ -35,6 +35,7 @@ deleteBtn.addEventListener("click", function(event) {
     task.remove();
     saveTasks();
 });
+    task.appendChild(editBtn);
     task.appendChild(deleteBtn);
     taskList.appendChild(task);
 
