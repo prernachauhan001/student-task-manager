@@ -89,7 +89,9 @@ function saveTasks() {
     taskList.querySelectorAll("li").forEach(function(task) {
         tasks.push({
             text: task.firstChild.textContent,
-            completed: task.classList.contains("completed")
+           completed: task.classList.contains("completed"),
+priority: task.dataset.priority,
+dueDate: task.dataset.dueDate
         });
     });
 
