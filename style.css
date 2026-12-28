@@ -11,3 +11,11 @@ body {
     justify-content: center;
     align-items: center;
 }
+.container {
+    background-color: white;
+    width: 90%;
+    max-width: 500px;
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0 4px 15px #0002;
+}
