@@ -22,6 +22,7 @@ deleteBtn.textContent = "Delete";
 deleteBtn.className = "delete-btn";
     task.addEventListener("click", function() {
     task.classList.toggle("completed");
+    saveTasks();
 });
 deleteBtn.addEventListener("click", function(event) {
     event.stopPropagation();
