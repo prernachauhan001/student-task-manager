@@ -117,3 +117,8 @@ p {
 .filters button:hover {
     background-color: #bfdbfe;
 }
+#priority {
+    padding: 8px;
+    border: 1px solid #cbd5e1;
+    border-radius: 6px;
+}
