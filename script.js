@@ -21,3 +21,8 @@ function addTask() {
     taskInput.value = "";
 }
 addBtn.addEventListener("click", addTask);
+taskInput.addEventListener("keydown", function(event) {
+    if (event.key === "Enter") {
+        addTask();
+    }
+});
