@@ -129,3 +129,13 @@ p {
     border-radius: 5px;
     margin-left: 10px;
 }
+#dueDate {
+    padding: 8px;
+    border: 1px solid #cbd5e1;
+    border-radius: 6px;
+}
+
+.date-label {
+    color: #64748b;
+    margin-left: 8px;
+}
