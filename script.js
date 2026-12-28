@@ -103,9 +103,14 @@ function loadTasks() {
     );
 
     tasks.forEach(function(savedTask) {
+        priorityInput.value = savedTask.priority || "low";
+
+dueDateInput.value = savedTask.dueDate || "";
         taskInput.value = savedTask.text;
 
         addTask(false);
+        priorityInput.value = "low";
+dueDateInput.value = "";
 
         if (savedTask.completed) {
             taskList.lastElementChild.classList.add("completed");
