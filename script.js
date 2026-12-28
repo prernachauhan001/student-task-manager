@@ -18,6 +18,13 @@ function addTask(shouldSave = true) {
     task.dataset.priority = priorityInput.value;
 
     task.textContent = taskText;
+    const priorityLabel = document.createElement("small");
+
+priorityLabel.textContent = priorityInput.value;
+
+priorityLabel.className = "priority-label";
+
+task.appendChild(priorityLabel);
     const editBtn = document.createElement("button");
 
 editBtn.textContent = "Edit";
