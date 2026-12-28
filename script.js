@@ -15,6 +15,10 @@ function addTask(shouldSave = true) {
     const task = document.createElement("li");
 
     task.textContent = taskText;
+    const editBtn = document.createElement("button");
+
+editBtn.textContent = "Edit";
+editBtn.className = "edit-btn";
     const deleteBtn = document.createElement("button");
 
 deleteBtn.textContent = "Delete";
