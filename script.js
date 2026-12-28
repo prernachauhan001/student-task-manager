@@ -3,3 +3,20 @@ const taskInput = document.getElementById("taskInput");
 const addBtn = document.getElementById("addBtn");
 
 const taskList = document.getElementById("taskList");
+
+function addTask() {
+    const taskText = taskInput.value;
+
+    if (taskText === "") {
+        alert("Please enter a task");
+        return;
+    }
+
+    const task = document.createElement("li");
+
+    task.textContent = taskText;
+
+    taskList.appendChild(task);
+
+    taskInput.value = "";
+}
