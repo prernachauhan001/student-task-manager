@@ -114,3 +114,6 @@ p {
     border-radius: 6px;
     cursor: pointer;
 }
+.filters button:hover {
+    background-color: #bfdbfe;
+}
