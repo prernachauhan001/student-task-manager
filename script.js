@@ -15,6 +15,11 @@ function addTask() {
     const task = document.createElement("li");
 
     task.textContent = taskText;
+    const deleteBtn = document.createElement("button");
+
+deleteBtn.textContent = "Delete";
+
+deleteBtn.className = "delete-btn";
     task.addEventListener("click", function() {
     task.classList.toggle("completed");
 });
