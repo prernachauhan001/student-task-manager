@@ -31,6 +31,7 @@ deleteBtn.addEventListener("click", function(event) {
     taskList.appendChild(task);
 
     taskInput.value = "";
+    saveTasks();
 }
 addBtn.addEventListener("click", addTask);
 taskInput.addEventListener("keydown", function(event) {
