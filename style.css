@@ -64,3 +64,7 @@ p {
     color: #334155;
     cursor: pointer;
 }
+#taskInput:focus {
+    outline: none;
+    border-color: #2563eb;
+}
