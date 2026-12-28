@@ -4,7 +4,7 @@ const addBtn = document.getElementById("addBtn");
 
 const taskList = document.getElementById("taskList");
 
-function addTask() {
+function addTask(shouldSave = true) {
     const taskText = taskInput.value.trim();
 
     if (taskText === "") {
@@ -22,7 +22,9 @@ deleteBtn.textContent = "Delete";
 deleteBtn.className = "delete-btn";
     task.addEventListener("click", function() {
     task.classList.toggle("completed");
+    if (shouldSave) {
     saveTasks();
+}
 });
 deleteBtn.addEventListener("click", function(event) {
     event.stopPropagation();
@@ -61,11 +63,12 @@ function loadTasks() {
     tasks.forEach(function(savedTask) {
         taskInput.value = savedTask.text;
 
-        addTask();
+        addTask(false);
 
         if (savedTask.completed) {
             taskList.lastElementChild.classList.add("completed");
         }
     });
+    saveTasks();
 }
 loadTasks();
