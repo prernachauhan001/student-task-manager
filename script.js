@@ -35,6 +35,19 @@ deleteBtn.addEventListener("click", function(event) {
     task.remove();
     saveTasks();
 });
+editBtn.addEventListener("click", function(event) {
+    event.stopPropagation();
+
+    const updatedText = prompt(
+        "Edit your task:",
+        task.firstChild.textContent
+    );
+
+    if (updatedText !== null && updatedText.trim() !== "") {
+        task.firstChild.textContent = updatedText.trim();
+        saveTasks();
+    }
+});
     task.appendChild(editBtn);
     task.appendChild(deleteBtn);
     taskList.appendChild(task);
