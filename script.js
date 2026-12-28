@@ -6,6 +6,7 @@ const taskList = document.getElementById("taskList");
 
 const priorityInput = document.getElementById("priority");
 
+const dueDateInput = document.getElementById("dueDate");
 function addTask(shouldSave = true) {
     const taskText = taskInput.value.trim();
 
